@@ -41,7 +41,7 @@
 
 </div>
 
-- 🚀 Full-Stack Web Developer specialized in building scalable and user-centric web applications with MERN stack & PHP.
+- 🚀 Full-Stack Web Developer specialized in building scalable and user-friendly web applications with MERN stack & PHP.
 - 🎓 Solid background in BS-IT with hands-on industry experience across multiple tech environments.
 - 💻 Strong focus on clean code, responsive design, UI/UX aesthetics, and interactive web experiences.
 - 🛠️ Passionate about modern web solutions, AI automation workflows, and continuous learning.
